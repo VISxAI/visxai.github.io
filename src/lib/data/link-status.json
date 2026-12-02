@@ -1,5 +1,5 @@
 {
-	"updatedAt": "2026-11-13",
+	"updatedAt": "2026-12-02",
 	"links": {
 		"http://aimacode.github.io/aima-javascript/5-Adversarial-Search/": {
 			"status": "live",
@@ -10,7 +10,7 @@
 			"status": "dead",
 			"code": null,
 			"since": "2026-11-13",
-			"error": "ConnectionRefused"
+			"error": "ENOTFOUND"
 		},
 		"http://formafluens.io/client/mix10.html": {
 			"status": "live",
@@ -21,7 +21,7 @@
 			"status": "dead",
 			"code": null,
 			"since": "2026-11-13",
-			"error": "ConnectionRefused"
+			"error": "ENOTFOUND"
 		},
 		"http://jku-vds-lab.at/hoxai-at-visxai/": {
 			"status": "live",
@@ -57,7 +57,7 @@
 			"status": "dead",
 			"code": null,
 			"since": "2026-11-13",
-			"error": "ConnectionRefused"
+			"error": "ENOTFOUND"
 		},
 		"http://visxai.stefansietzen.at/": {
 			"status": "live",
@@ -292,19 +292,19 @@
 			"since": "2026-11-13"
 		},
 		"https://observablehq.com/@clpuc/analyzing-the-design-space-for-visualizing-neural-attenti": {
-			"status": "live",
-			"code": 200,
-			"since": "2026-11-13"
+			"status": "unknown",
+			"code": 429,
+			"since": "2026-12-02"
 		},
 		"https://observablehq.com/@krisrs1128/remembrances-of-states-past": {
-			"status": "live",
-			"code": 200,
-			"since": "2026-11-13"
+			"status": "unknown",
+			"code": 429,
+			"since": "2026-12-02"
 		},
 		"https://observablehq.com/@visforpinns/visualization-for-understanding-pinns": {
-			"status": "live",
-			"code": 200,
-			"since": "2026-11-13"
+			"status": "unknown",
+			"code": 429,
+			"since": "2026-12-02"
 		},
 		"https://pair-code.github.io/interpretability/text-dream/explainable/": {
 			"status": "live",
@@ -457,9 +457,9 @@
 			"since": "2026-11-13"
 		},
 		"https://visagg.cpsc.ucalgary.ca/ncdl-explainer/": {
-			"status": "live",
-			"code": 200,
-			"since": "2026-11-13"
+			"status": "unknown",
+			"code": 403,
+			"since": "2026-12-02"
 		},
 		"https://visual-intelligence-umn.github.io/GNN-101/": {
 			"status": "live",
