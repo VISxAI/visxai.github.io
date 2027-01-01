@@ -1,5 +1,5 @@
 {
-	"updatedAt": "2026-12-02",
+	"updatedAt": "2027-01-01",
 	"links": {
 		"http://aimacode.github.io/aima-javascript/5-Adversarial-Search/": {
 			"status": "live",
@@ -85,9 +85,9 @@
 			"since": "2026-11-13"
 		},
 		"https://aeri206.github.io/explaining-explainable-ml/": {
-			"status": "dead",
-			"code": 404,
-			"since": "2026-11-13"
+			"status": "live",
+			"code": 200,
+			"since": "2027-01-01"
 		},
 		"https://alechelbling.com/blog/rectified-flow/": {
 			"status": "live",
@@ -457,9 +457,9 @@
 			"since": "2026-11-13"
 		},
 		"https://visagg.cpsc.ucalgary.ca/ncdl-explainer/": {
-			"status": "unknown",
-			"code": 403,
-			"since": "2026-12-02"
+			"status": "live",
+			"code": 200,
+			"since": "2027-01-01"
 		},
 		"https://visual-intelligence-umn.github.io/GNN-101/": {
 			"status": "live",
